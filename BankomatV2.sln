@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankomatV2", "BankomatV2\BankomatV2.csproj", "{6ED83E33-C627-46B8-B599-01015824762A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AllMethods", "AllMethods\AllMethods.csproj", "{159E8193-E262-4160-8E94-C8DC17041775}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ED83E33-C627-46B8-B599-01015824762A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ED83E33-C627-46B8-B599-01015824762A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ED83E33-C627-46B8-B599-01015824762A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ED83E33-C627-46B8-B599-01015824762A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{159E8193-E262-4160-8E94-C8DC17041775}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{159E8193-E262-4160-8E94-C8DC17041775}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{159E8193-E262-4160-8E94-C8DC17041775}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{159E8193-E262-4160-8E94-C8DC17041775}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

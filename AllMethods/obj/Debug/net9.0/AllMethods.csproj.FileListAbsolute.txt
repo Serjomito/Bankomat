@@ -1,0 +1,11 @@
+/home/sergey/RiderProjects/BankomatV2/AllMethods/bin/Debug/net9.0/AllMethods.deps.json
+/home/sergey/RiderProjects/BankomatV2/AllMethods/bin/Debug/net9.0/AllMethods.dll
+/home/sergey/RiderProjects/BankomatV2/AllMethods/bin/Debug/net9.0/AllMethods.pdb
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.GeneratedMSBuildEditorConfig.editorconfig
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.AssemblyInfoInputs.cache
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.AssemblyInfo.cs
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.csproj.CoreCompileInputs.cache
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.dll
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/refint/AllMethods.dll
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/AllMethods.pdb
+/home/sergey/RiderProjects/BankomatV2/AllMethods/obj/Debug/net9.0/ref/AllMethods.dll
